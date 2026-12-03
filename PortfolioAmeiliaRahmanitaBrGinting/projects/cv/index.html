@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CV Ameilia Rahmanita Br Ginting</title>
+  <style>
+    /* Warna utama: biru elegan + abu netral */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f4f6f9;
+      color: #2c3e50;
+    }
+
+    .cv-wrapper {
+      display: flex;
+      max-width: 1000px;
+      margin: 40px auto;
+      background: #fff;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    /* Sidebar kiri */
+    .left-column {
+      width: 35%;
+      background-color: #34495e;
+      color: white;
+      padding: 30px 20px;
+      box-sizing: border-box;
+    }
+
+    .left-column h1 {
+      font-size: 24px;
+      margin: 10px 0 5px;
+      text-align: center;
+    }
+
+    .left-column h1 span {
+      font-weight: 300;
+      display: block;
+      font-size: 18px;
+    }
+
+    .title {
+      text-align: center;
+      font-style: italic;
+      font-size: 14px;
+      margin-bottom: 30px;
+      color: #bdc3c7;
+    }
+
+    .photo {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .photo img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid white;
+      box-shadow: 0 0 8px rgba(0,0,0,0.3);
+    }
+
+    .section {
+      margin-bottom: 25px;
+    }
+
+    .left-column h2 {
+      font-size: 16px;
+      border-bottom: 1px solid white;
+      padding-bottom: 5px;
+      margin-bottom: 10px;
+    }
+
+    .left-column ul,
+    .contact {
+      list-style: none;
+      padding-left: 0;
+      line-height: 1.6;
+    }
+
+    /* Konten kanan */
+    .right-column {
+      width: 65%;
+      padding: 30px;
+      box-sizing: border-box;
+    }
+
+    .right-column h2 {
+      font-size: 18px;
+      border-bottom: 2px solid #2980b9;
+      padding-bottom: 5px;
+      margin-bottom: 15px;
+      color: #2c3e50;
+    }
+
+    .item {
+      margin-bottom: 20px;
+    }
+
+    .item h3 {
+      margin: 0;
+      font-size: 16px;
+      color: #2c3e50;
+    }
+
+    .item .sub {
+      font-size: 13px;
+      color: #7f8c8d;
+      margin-bottom: 5px;
+    }
+
+    .right-column ul {
+      padding-left: 20px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+      .cv-wrapper {
+        flex-direction: column;
+      }
+
+      .left-column,
+      .right-column {
+        width: 100%;
+      }
+
+      .right-column {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="cv-wrapper">
+    <div class="left-column">
+      <div class="photo">
+        <img src="img/profil.webp" alt="Foto Profil Ameilia Rahmanita Br Ginting">
+      </div>
+      <h1>Ameilia Rahmanita<br><span>Br Ginting</span></h1>
+      <p class="title">Mahasiswi Teknik Informatika</p>
+
+      <div class="section">
+        <h2>Kontak</h2>
+        <ul class="contact">
+          <li><strong>Telepon:</strong> 0812-3456-7890</li>
+          <li><strong>Email:</strong> ameilia.ginting@email.com</li>
+          <li><strong>Alamat:</strong> Jl. Bunga Sakura Gg Bukit No. 8, Medan</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>Keahlian</h2>
+        <ul>
+          <li>HTML, CSS, JavaScript Dasar</li>
+          <li>Microsoft Office</li>
+          <li>Desain Grafis (Canva, Figma)</li>
+          <li>Public Speaking & Komunikasi</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>Hobi</h2>
+        <ul>
+          <li>Membaca dan Menulis</li>
+          <li>Desain Digital</li>
+          <li>Mendengarkan Musik</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="right-column">
+      <div class="section">
+        <h2>Profil Singkat</h2>
+        <p>Saya adalah mahasiswi aktif jurusan Teknik Informatika yang memiliki ketertarikan dalam bidang pengembangan web, desain UI/UX, dan komunikasi digital. Saya memiliki kemampuan kerja tim yang baik dan aktif di berbagai organisasi kampus.</p>
+      </div>
+
+      <div class="section">
+        <h2>Pendidikan</h2>
+        <div class="item">
+          <h3>SD Negeri 064025</h3>
+          <p class="sub">2012 – 2018</p>
+        </div>
+        <div class="item">
+          <h3>SMP Negeri 41 Medan</h3>
+          <p class="sub">2018 – 2021</p>
+        </div>
+        <div class="item">
+          <h3>SMAS Muhammadiyah 2 Medan</h3>
+          <p class="sub">Jurusan IPA (2021 – 2024)</p>
+        </div>
+        <div class="item">
+          <h3>Universitas Satya Terra Bhinneka</h3>
+          <p class="sub">S1 Teknik Informatika (2024 – Sekarang)</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Pengalaman</h2>
+        <div class="item">
+          <h3>Anggota Club IT - SMAS Muhammadiyah 2 Medan</h3>
+          <p class="sub">2021 – 2024</p>
+          <p>Membuat desain grafis menggunakan Canva dan pembuatan blog sekolah.</p>
+        </div>
+        <div class="item">
+          <h3>Memodifikasi Aplikasi / Sistem</h3>
+          <p class="sub">Juli – September 2023</p>
+          <p>Mengedit HTML dan CSS template blog gratis agar lebih menarik dan personal.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
